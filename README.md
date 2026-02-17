@@ -1,16 +1,15 @@
-## Hi there 👋
+# Walker "Thomas" Owen
+Software Engineering Graduate from TripleTen
 
-<!--
-**walko25/walko25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+- JavaScript, React, Node.js, HTML, CSS
+- Git, REST APIs, ERP systems (SAP, QuickBooks)
 
-Here are some ideas to get you started:
+## Projects
+- [Bliss Landing] https://walko25.github.io/bliss_landing_frontend/ 
+- [WTWR App] https://www.wtwr.2526.jumpingcrab.com/
+- [Spots] https://walko25.github.io/se_project_spots/ 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- [LinkedIn](https://www.linkedin.com/in/thomaswalkerowen/)
+- Email: walkowen@gmail.com
